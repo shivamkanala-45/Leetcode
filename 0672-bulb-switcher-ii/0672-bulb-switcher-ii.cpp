@@ -3,7 +3,7 @@ public:
     int flipLights(int n, int p) {
         set<string> st;
 
-        n = min(n, 6);
+        n = min(n, 3);
 
         for (int i = 0; i < 16; i++) {
             string s = bitset<4>(i).to_string();
