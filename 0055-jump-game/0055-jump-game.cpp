@@ -1,18 +1,21 @@
 class Solution {
 public:
     bool canJump(vector<int>& v) {
-        int n=v.size();
-        if(n==1) return 1;
-        if(n==2) return v[0]!=0;
-        int c=1;
-        for(int i=n-2;i>=0;i--)
-        {
-            if(v[i]<c)
-            c++;
-            else
-            c=1;
+        int n = v.size();
+        vector<bool> b(n);
+        int y=v[0];
+        for (int i = 0; i <= min(y,n); i++)
+            b[i] = true;
+        if(b[n-1]) return true;
+        for (int i = 1; i < n; i++) {
+            if (b[i]) {
+                int j = 1;
+                while (j + i < n && j<= v[i]) {
+                    b[j + i] = true;
+                    j++;
+                }
+            }
         }
-        if(c==1) return 1;
-        return 0;
+        return b[n-1];
     }
 };
