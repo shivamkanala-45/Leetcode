@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/shivamkanala-45/Leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2295-replace-elements-in-an-array](https://github.com/shivamkanala-45/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/shivamkanala-45/Leetcode/tree/master/2301-match-substring-after-replacement) |
+| [2369-check-if-there-is-a-valid-partition-for-the-array](https://github.com/shivamkanala-45/Leetcode/tree/master/2369-check-if-there-is-a-valid-partition-for-the-array) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/shivamkanala-45/Leetcode/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shivamkanala-45/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shivamkanala-45/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -384,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shivamkanala-45/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/shivamkanala-45/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/shivamkanala-45/Leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2369-check-if-there-is-a-valid-partition-for-the-array](https://github.com/shivamkanala-45/Leetcode/tree/master/2369-check-if-there-is-a-valid-partition-for-the-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/shivamkanala-45/Leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shivamkanala-45/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/shivamkanala-45/Leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
